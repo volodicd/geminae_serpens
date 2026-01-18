@@ -4,7 +4,7 @@ service:
   image: ghcr.io/${GITHUB_REPOSITORY_OWNER}/light:${TAG}
   
 routing:
-  domain: light.volodic.com
+  domain: light.volodic.com #test
   port: 5000
 
 resources:
